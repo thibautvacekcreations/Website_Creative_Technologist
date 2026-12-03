@@ -617,7 +617,12 @@ main{display:block}
 .page-about .site-footer{padding-top:30px}
 
 /* ---------- RESPONSIVE ---------- */
+.pj-text{height:auto;min-height:calc(100svh - 110px)}
+@media (max-height:700px){ .pj-text{position:static;min-height:0} }
 @media (max-width:900px){
+  .pj{grid-template-columns:minmax(0,1fr)}
+  .pj-text,.pj-media{min-width:0}
+  .pj-overview,.pj-title{overflow-wrap:anywhere}
   .hero{grid-template-columns:1fr;padding:92px 0 40px;text-align:center}
   .hero-text{padding:0 var(--pad)}
   .hero-text .display{align-items:center}

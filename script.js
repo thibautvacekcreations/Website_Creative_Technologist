@@ -151,6 +151,26 @@ document.querySelectorAll('.ticker img.spiral').forEach(img => {
   img.replaceWith(s);
 });
 
+/* CV : télécharge le PDF dans la langue du site */
+(() => {
+  const btn = document.getElementById('resume-btn');
+  if (!btn) return; // autres pages : rien à faire
+
+  const FILES = {
+    en: { href: 'pictures/ABOUT/ThibautVACEK_Resume.pdf', name: 'Resume-Thibaut-Vacek.pdf' },
+    fr: { href: 'pictures/ABOUT/ThibautVACEK_CV.pdf', name: 'CV-Thibaut-Vacek.pdf' }
+  };
+
+  const update = lang => {
+    const f = FILES[lang] || FILES.en;
+    btn.href = f.href;
+    btn.download = f.name; // nom du fichier chez le visiteur
+  };
+
+  update(window.TV.lang);                                  // au chargement
+  window.addEventListener('tv:lang', e => update(e.detail)); // au changement EN/FR
+})();
+
 // Bandeaux défilants : on duplique le contenu pour couvrir n'importe quelle largeur d'écran
 
 document.querySelectorAll('.ticker-track').forEach(track => {

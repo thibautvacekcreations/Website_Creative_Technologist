@@ -47,22 +47,23 @@
     /* ---------- HOME ---------- */
     'View projects': 'Voir les projets',
     'FROM IDEAS TO IMPACT,': 'DES IDÉES À L’IMPACT,',
-    'THROUGH ART & SCIENCE': 'PAR L’ART & LA SCIENCE',
+    'THROUGH ART & SCIENCE': 'À LA CROISÉE DE L’ART & DE LA SCIENCE',
     'Creative Technologist — I bring my scientific knowledge and engineering background together with my creative practice to develop technological solutions that serve the project and turn ideas into meaningful experiences.':
-      'Technologue créatif — Je réunis mes connaissances scientifiques et ma formation d’ingénieur avec ma pratique créative pour développer des solutions technologiques au service du projet et transformer des idées en expériences qui comptent.',
+      'Ingénieur en projets créatifs — Mes connaissances scientifiques, ma formation d’ingénieur et mon expérience créative au service des projets : transformer des idées en expériences qui comptent.',
     '10+ years of making': 'Plus de 10 ans de création',
     'International Experience': 'Expérience internationale',
-    '100% self-directed creation': '100 % de création autodirigée',
-    'SELECTED WORK': 'PROJETS SÉLECTIONNÉS',
+    '50+ Sound Pieces': 'Plus de 50 pièces sonores',
+    '100% self-directed creation': 'Expérience internationale',
+    'SELECTED WORK': 'PROJETS MARQUANTS',
     'Projects': 'Des projets',
     'that speak for themselves.': 'qui parlent d’eux-mêmes.',
     'EXPERTISE': 'EXPERTISE',
-    'Ways': 'Comment',
-    'I can help.': 'je peux aider.',
+    'Ways': '',
+    'I can help.': 'Ce que je peux apporter',
     'Signal Processing': 'Traitement du signal',
     'Filters, spectral analysis, and real-time processing for sound and research.': 'Filtres, analyse spectrale et traitement en temps réel pour le son et la recherche.',
     'Project Management & Strategy': 'Gestion de projet & stratégie',
-    'Scoping, planning and delivering complex projects from concept to operations.': 'Cadrage, planification et réalisation de projets complexes, du concept à l’exploitation.',
+    'Scoping, planning and delivering complex projects from concept to operations.': 'Cadrage, planification et réalisation de projets complexes, du concept à la concretisation.',
     'Sound Production': 'Production sonore',
     'Recording, mixing, and artistic direction for live performances and studio releases.': 'Enregistrement, mixage et direction artistique pour des performances live et des sorties studio.',
     'Creative Technology': 'Technologie créative',
@@ -74,7 +75,7 @@
 
     /* ---------- PROJECTS ---------- */
     'A selection of work from the last few years. Installations, live shows, scientific projects and sound pieces.':
-      'Une sélection de travaux de ces dernières années. Installations, concerts, projets scientifiques et pièces sonores.',
+      'Une sélection de travaux de ces dernières années. Installations, concerts, projets scientifiques et sonores.',
     'LIVE SESSION': 'SESSION LIVE',
     'COLLABORATIONS': 'COLLABORATIONS',
     'AUDIO SOURCE SEPARATION': 'SÉPARATION DE SOURCES AUDIO',
@@ -85,39 +86,40 @@
 
     /* ---------- MUSIC ---------- */
     'An atmospheric blend of electronic music, indie influences and organic instrumentation, combining intimate vocals, guitar and layered production with rhythmic, immersive textures.':
-      'Un mélange atmosphérique de musique électronique, d’influences indie et d’instrumentation organique, mêlant voix intimistes, guitare et production en couches à des textures rythmiques et immersives.',
+      'Des voix intimistes, des guitares aux textures singulières et une production soignée composent un mélange atmosphérique de musique électronique et organique.',
     'Position in the track': 'Position dans le morceau',
     'Play / Pause': 'Lecture / Pause',
-    'Listen everywhere': 'Écouter partout',
+    'Listen everywhere': 'Écouter n’importe où',
     'LISTEN': 'ÉCOUTER',
-    'EVERYWHERE': 'PARTOUT',
+    'EVERYWHERE': 'N’IMPORTE OÙ',
     'Shows': 'Concerts',
     'Upcoming': 'À venir',
+    'New dates coming soon': 'De nouvelles dates arrivent bientôt',
     'Past': 'Passés',
     'Other works': 'Autres travaux',
     '27 Nov 2026': '27 nov. 2026',
     '6 March 2026': '6 mars 2026',
 
     /* ---------- ABOUT ---------- */
-    'Hi, I’m Thibaut,': 'Bonjour, je suis Thibaut,',
+    'Hi, I’m Thibaut,': 'Bienvenue dans mon univers,',
     'A musician, creative technologist and scientist exploring the intersection of':
-      'Musicien, technologue créatif et scientifique, j’explore l’intersection du',
-    'sound, technology, and live performance': 'son, de la technologie et de la performance live',
+      'Musicien, créateur et ingénieur, j’explore les liens entre',
+    'sound, technology, and live performance': 'son, technologie et expression artistique',
     'DOWNLOAD RESUME': 'TÉLÉCHARGER LE CV',
     'Based in': 'Basé à',
     'Working': 'Disponible',
     'Worldwide, remote or on site': 'Dans le monde entier, à distance ou sur site',
     'BIO': 'BIO',
-    'Engineering and Sound, in whatever the project needs.': 'Ingénierie et son, selon ce dont le projet a besoin.',
+    'Engineering and Sound, in whatever the project needs.': 'Ingénierie et son, et tout ce dont le projet a besoin',
     'I’m a creative technologist with a background in fundamental physics and project management in complex transport projects. My work sits at the intersection of science, technology, and creative practice, combining analytical thinking with a hands-on approach to sound, live performance, and emerging technologies.':
-      'Je suis technologue créatif, avec une formation en physique fondamentale et en gestion de projet dans des projets de transport complexes. Mon travail se situe à l’intersection de la science, de la technologie et de la pratique créative, en alliant réflexion analytique et approche concrète du son, de la performance live et des technologies émergentes.',
+      'De formation scientifique, spécialisé en physique fondamentale et fort d’une expérience en gestion de projets de transport complexes, je développe une approche à la croisée de l’ingénierie, des sciences et de la création.',
     'My experience spans scientific research, large-scale infrastructure, and multidisciplinary project delivery. I’m interested in turning complex ideas into tangible experiences — from systems and tools to music and interactive projects.':
-      'Mon expérience couvre la recherche scientifique, les infrastructures de grande envergure et la conduite de projets pluridisciplinaires. J’aime transformer des idées complexes en expériences tangibles — des systèmes et outils à la musique et aux projets interactifs.',
+      'Mon parcours m’a amené à explorer des univers variés, de la recherche scientifique aux grands projets d’infrastructure, en passant par la création musicale et les technologies émergentes. J’associe réflexion analytique et démarche expérimentale pour concevoir, développer et concrétiser des idées, qu’il s’agisse de systèmes, d’outils, d’expériences sonores ou de projets interactifs. Ce qui me motive : faire dialoguer les disciplines, explorer de nouvelles possibilités et transformer des concepts complexes en réalisations concrètes.',
     'EXPERIENCE': 'EXPÉRIENCE',
     'STUDIES': 'FORMATION',
 
     /* Expérience */
-    'Operations Engineer': 'Ingénieur exploitation',
+    'Operations Engineer': 'Ingénieur Opérations',
     'Sydney, Australia': 'Sydney, Australie',
     'March 2025 - today': 'Mars 2025 - aujourd’hui',
     'Project Management': 'Gestion de projet',
@@ -139,7 +141,7 @@
     'Computational Plasma Physics (PIC Simulations)': 'Physique des plasmas numérique (simulations PIC)',
     'Tools: Matlab, Radia, Python': 'Outils : Matlab, Radia, Python',
 
-    'Data Engineer': 'Ingénieur data',
+    'Data Engineer': 'Ingénieur Data Science & Signal Processing',
     'Audio Data Analysis and Signal Processing, Laboratoire Traitement et Apprentissage':
       'Analyse de données audio et traitement du signal, Laboratoire Traitement et Apprentissage',
     'April 2022 - Sept 2022': 'Avril 2022 - sept. 2022',
@@ -148,7 +150,7 @@
     'Audio Source Separation': 'Séparation de sources audio',
     'Tools: Tensorflow, Docker, Python': 'Outils : Tensorflow, Docker, Python',
 
-    'Social Affairs Assistant': 'Assistant affaires sociales',
+    'Social Affairs Assistant': 'Collaborateur aux affaires sociales',
     'Roma, Italy': 'Rome, Italie',
     'June 2021 - August 2021': 'Juin 2021 - août 2021',
     'Policy Research & Government Relations': 'Recherche en politiques publiques & relations institutionnelles',
@@ -156,8 +158,8 @@
     'Strategic Reporting & Stakeholder Briefings': 'Rapports stratégiques & notes de synthèse',
 
     /* Formation */
-    'General Engineering Master Degree': 'Master d’ingénierie générale',
-    'Strong Scientific & Mathematical Foundations': 'Solides bases scientifiques & mathématiques',
+    'General Engineering Master Degree': 'Cycle ingénieur polytechnicien',
+    'Strong Scientific & Mathematical Foundations': 'Physique fondamentale & Mathématiques avancées',
     'Signal Processing & Systems Analysis': 'Traitement du signal & analyse de systèmes',
     'Computer Science & Computational Methods': 'Informatique & méthodes numériques',
     'Acoustics & Sound Engineering (M1)': 'Acoustique & ingénierie sonore (M1)',
@@ -165,7 +167,7 @@
     'Acoustics & Psychoacoustics': 'Acoustique & psychoacoustique',
     'Digital Audio Systems & Spatial Sound': 'Systèmes audio numériques & son spatialisé',
     'Fusion and Plasma Physics': 'Fusion et physique des plasmas',
-    'Institut Polytechnique de Paris | Master Degree': 'Institut Polytechnique de Paris | Master',
+    'Institut Polytechnique de Paris | Master Degree': 'Institut Polytechnique de Paris (M2)',
     'Fusion & Plasma Physics': 'Fusion & physique des plasmas',
     'Magnetohydrodynamics & Astrophysical Plasmas': 'Magnétohydrodynamique & plasmas astrophysiques',
     'Cold Plasma Physics & Plasma Jets': 'Plasmas froids & jets de plasma',
@@ -175,7 +177,7 @@
 
     /* Contact */
     'Have an idea?': 'Une idée ?',
-    'Tell me about it.': 'Parlez-m’en.',
+    'Tell me about it.': 'Dites moi tout.',
     'NAME': 'NOM',
     'EMAIL': 'EMAIL',
     'PROJECT': 'PROJET',
